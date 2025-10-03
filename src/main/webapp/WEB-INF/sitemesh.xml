@@ -1,0 +1,5 @@
+<decorator-mappings>
+    <decorator name="default" page="/WEB-INF/views/layout.jsp">
+        <pattern>/*</pattern>
+    </decorator>
+</decorator-mappings>
